@@ -30,6 +30,17 @@
 <br>
 
 ---
+<h2>🕹️ Just For Fun</h2>
+<p>
+  <a href="https://drunken-goddess-reflux-guide.vercel.app/">
+    <img src="https://img.shields.io/badge/🍺%20Drunken%20Goddess-Reflux%20Guide-ff69b4?style=for-the-badge&labelColor=2d2d2d" alt="Drunken Goddess Reflux Guide"/>
+  </a>
+  <a href="https://hololive-card-search.vercel.app/">
+    <img src="https://img.shields.io/badge/🃏%20Hololive-Card%20Search-00bfff?style=for-the-badge&labelColor=2d2d2d" alt="Hololive Card Search"/>
+  </a>
+</p>
+
+---
 <p align="center">
   <img src="https://count.getloli.com/get/@Hatomoyo2721?theme=gelbooru" alt="counter" />
 </p>
