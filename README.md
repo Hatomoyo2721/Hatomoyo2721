@@ -31,16 +31,28 @@
 
 ---
 <h2>🕹️ Just For Fun</h2>
-<p>
-  <a href="https://drunken-goddess-reflux-guide.vercel.app/">
-    <img src="https://img.shields.io/badge/🍺%20Drunken%20Goddess-Reflux%20Guide-ff69b4?style=for-the-badge&labelColor=2d2d2d" alt="Drunken Goddess Reflux Guide"/>
-  </a>
-</p>
-<p>
-  <a href="https://hololive-card-search.vercel.app/">
-    <img src="https://img.shields.io/badge/🃏%20Hololive-Card%20Search-00bfff?style=for-the-badge&labelColor=2d2d2d" alt="Hololive Card Search"/>
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://drunken-goddess-reflux-guide.vercel.app/">
+        <img src="images/DGR.png" alt="Drunken Goddess Reflux Guide" width="100%" />
+      </a>
+      <br />
+      <a href="https://drunken-goddess-reflux-guide.vercel.app/">
+        <img src="https://img.shields.io/badge/🍺%20Drunken%20Goddess-Reflux%20Guide-ff69b4?style=for-the-badge&labelColor=2d2d2d" alt="Drunken Goddess Reflux Guide"/>
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://hololive-card-search.vercel.app/">
+        <img src="images/HCS.png" alt="Hololive Card Search" width="100%" />
+      </a>
+      <br />
+      <a href="https://hololive-card-search.vercel.app/">
+        <img src="https://img.shields.io/badge/🃏%20Hololive-Card%20Search-00bfff?style=for-the-badge&labelColor=2d2d2d" alt="Hololive Card Search"/>
+      </a>
+    </td>
+  </tr>
+</table>
 <br>
 
 ---
