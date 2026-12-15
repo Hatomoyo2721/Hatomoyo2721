@@ -36,7 +36,6 @@
     <img src="https://img.shields.io/badge/🍺%20Drunken%20Goddess-Reflux%20Guide-ff69b4?style=for-the-badge&labelColor=2d2d2d" alt="Drunken Goddess Reflux Guide"/>
   </a>
 </p>
-<br>
 <p>
   <a href="https://hololive-card-search.vercel.app/">
     <img src="https://img.shields.io/badge/🃏%20Hololive-Card%20Search-00bfff?style=for-the-badge&labelColor=2d2d2d" alt="Hololive Card Search"/>
